@@ -1,0 +1,26 @@
+{
+    "schema":  1,
+    "version":  "1.0.0",
+    "package":  {
+                    "asset":  "steam-components.zip",
+                    "sha256":  "86fac61bf1f0f24bd51d8226f8556fcb2061e7655d0a4081ac4fba1cf195693b"
+                },
+    "managed_files":  {
+                          "dwmapi.dll":  "ec2667397b85d4215a2be45a5b0709501879fcc17f6b9c2e527c6bd7c3fab8ba",
+                          "dwmapi.exp":  "680a98afa8b846bdeac00a17daa60c8008ac2e620cb90e8bf65006530125c0ac",
+                          "dwmapi.lib":  "d7aa5e8a24d2dec19f1a7f1bd1ed84404f7d060359cd2f464c3fb4632d07cda9",
+                          "lua_static.lib":  "449291ad3ee16d0f1266054bf4748ae70ec45e331bead4c2fa6202eb85c33eaa",
+                          "OpenSteamTool.dll":  "ba1175f6750b15ae4e2f62234910fa004cc07a0a82a0dd71f95a35af460357d4",
+                          "OpenSteamTool.exp":  "67976a1e4f941ecfb0543ca6f31023220696d21635909215d4731c5b872132a7",
+                          "OpenSteamTool.lib":  "db2d42e934a1e36d4b2607d174a1023d4f8a83cee391be04f4113193b75c7a98",
+                          "xinput1_4.dll":  "dbeeeea0b080f743a47fb902f03ff1b623493aa31668da049995e2dcc52b69f6",
+                          "xinput1_4.exp":  "acb0495a0a34576b0ae869a1d779fefd66c0c762d43f3ced1e22ce4e5bf0e3fb",
+                          "xinput1_4.lib":  "a5995299f5d29833d7808434af6d2b7412f4c0a551aab89daa343a76df5a28b2"
+                      },
+    "bootstrap_files":  {
+                            "initialize.ps1":  "438717cd536115580edbc736edda6e7c5aa2364e332ece37062778c1ea718ceb",
+                            "Deploy-Local.ps1":  "b2c9dde14c116ad3749381310107ce49116cb7ae097cb2ee6781ab8842cac15b",
+                            "dll/cloud_redirect.dll":  "e0fa412d1dc41c40aff0f733c5c42dd2c004a8fafce355ae2ef13b5541349996",
+                            "dll/cloud_redirect.dll.sha256":  "cda3e6c08407454b7ac5b638484e6f492706d36ab4e13cd3f49e3cd639ea7f05"
+                        }
+}
